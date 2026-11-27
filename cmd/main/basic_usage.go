@@ -23,7 +23,7 @@ import (
 	"github.com/Autumn-27/ScopeSentry/internal/utils/ct/types"
 )
 
-func main() {
+
 	// 创建SDK配置
 	opts := &types.SDKOptions{
 		// CT日志服务器配置
